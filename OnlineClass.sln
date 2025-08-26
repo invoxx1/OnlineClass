@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnlineClass", "WindowsFormsApp1\OnlineClass.csproj", "{8A688537-7CD2-4149-A51E-E50ECFC11301}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8A688537-7CD2-4149-A51E-E50ECFC11301}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8A688537-7CD2-4149-A51E-E50ECFC11301}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8A688537-7CD2-4149-A51E-E50ECFC11301}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8A688537-7CD2-4149-A51E-E50ECFC11301}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FB9E2CBD-4081-4DE6-A467-03DC9BCB209D}
+	EndGlobalSection
+EndGlobal
